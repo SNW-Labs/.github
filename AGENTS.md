@@ -1,0 +1,18 @@
+# AGENTS.md
+
+## What this is
+The SNW Labs GitHub organisation profile. GitHub shows `profile/README.md` from this public repo (`SNW-Labs/.github`) on https://github.com/SNW-Labs.
+
+## Content rules (from the owner)
+- Studio is based in Sydney, Australia.
+- Don't link snwcl.com. Links: https://snw.com.au and the GitHub org only.
+- Don't call the apps "small"; the studio also does web development.
+- App list comes from the projects in `C:\claude` on the owner's PC. Only SNWCL Weather is released (as of 2026-12-05); the rest are "Coming soon".
+- "Word Finder" is a placeholder name for the `finder-word-meta` game; confirm the real name with the owner.
+
+## Owner preferences
+- Keep replies short and plain; be economical with tokens and tool calls.
+- Git: branch -> commit -> PR -> request review from Warren-0 (skip if it fails) -> comment "Seen" -> squash merge. No AI attribution anywhere.
+
+## Status
+Published 2026-12-05.
