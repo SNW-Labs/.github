@@ -12,7 +12,7 @@ The SNW Labs GitHub organisation profile. GitHub shows `profile/README.md` from 
 
 ## Owner preferences
 - Keep replies short and plain; be economical with tokens and tool calls.
-- Git: branch -> commit -> PR -> request review from Warren-0 (skip if it fails) -> comment "Seen" -> squash merge. No AI attribution anywhere.
+- Git: branch -> commit -> PR -> request review from snw-dev (skip if it fails) -> comment "Seen" -> squash merge. No AI attribution anywhere.
 
 ## Status
 Published 2026-12-05.

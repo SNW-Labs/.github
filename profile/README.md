@@ -1,10 +1,14 @@
 <div align="center">
 
-# SNW Labs
+# SNW LABS
+SOFTWARE · DEVELOPMENT · DESIGN
 
-**Apps and websites for Android, Meta Quest, the web and the connected home.**
+**Ideas into reality.**
 
-An independent software studio from Sydney, Australia.
+An independent software studio based in Sydney, Australia.<br>
+Android and Meta Quest apps, web platforms, business applications and smart home.
+
+Software · Web · UI/UX · Technology
 
 [Website](https://snw.com.au) · [GitHub](https://github.com/SNW-Labs)
 
@@ -23,18 +27,18 @@ An independent software studio from Sydney, Australia.
 
 | App | Platform | What it does |
 | --- | --- | --- |
-| **SNWCL Weather** | Android | Home-screen weather widgets with BOM forecasts, hazard and fire danger alerts, and Home Assistant readings |
+| **SNWCL Weather** | Android | Australian weather on your home screen, from the Bureau itself. Coming to Google Play; available now on request. |
 
-### Coming soon
+### In the lab
 
 | App | Platform | What it does |
 | --- | --- | --- |
-| **Cams for Frigate NVR** | Meta Quest | Watch your Frigate cameras live, with events and clips *(alpha testing)* |
-| **Cams for Frigate NVR** | Android | A fast, fully native Frigate client for phones and tablets |
-| **Word Finder** | Meta Quest | Word search with daily puzzles, quick play and packs, growing into full VR |
-| **PocketHouse** | Android | Offline budgets, bills, subscriptions and savings goals, with no accounts and no ads |
-| **Spatial Home** | Meta Quest 3 / 3S | Smart-home dashboard of floating panels in passthrough |
-| **FamilyChat** | Android, Web | Private, end-to-end encrypted family messaging |
+| **Cams for Frigate NVR** | Meta Quest, Android | Your Frigate cameras, live, in a window on Meta Quest. |
+| **FamilyChat** | Android, Web | A private, end-to-end encrypted messenger for one family. |
+| **FamilyMeals** | Android tablet, Web | The family's meal planner for the kitchen tablet. |
+| **Word Finder** | Meta Quest | Word search with daily puzzles, growing into full VR. |
+| **PocketHouse** | Android | Household money, kept on your phone. |
+| **Spatial Home** | Meta Quest 3 / 3S | Your smart home as floating panels in passthrough. |
 
 ### Tech we use
 
@@ -45,6 +49,12 @@ An independent software studio from Sydney, Australia.
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-663399?logo=css&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+![Perl](https://img.shields.io/badge/Perl-39457E?logo=perl&logoColor=white)
 
 **Android and XR**
 
@@ -62,7 +72,14 @@ An independent software studio from Sydney, Australia.
 **Web and 3D**
 
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?logo=svelte&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white)
 
@@ -73,9 +90,19 @@ An independent software studio from Sydney, Australia.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![nginx](https://img.shields.io/badge/nginx-009639?logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![Amazon Lightsail](https://img.shields.io/badge/Amazon%20Lightsail-232F3E?logo=amazonwebservices&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?logo=amazons3&logoColor=white)
+![Amazon CloudFront](https://img.shields.io/badge/Amazon%20CloudFront-8C4FFF?logo=amazonwebservices&logoColor=white)
+![Amazon ECS](https://img.shields.io/badge/Amazon%20ECS-FF9900?logo=amazonecs&logoColor=black)
+![Amazon ECR](https://img.shields.io/badge/Amazon%20ECR-FF9900?logo=amazonwebservices&logoColor=black)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![k3s](https://img.shields.io/badge/k3s-FFC61C?logo=k3s&logoColor=black)
+![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?logo=homeassistant&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 ### How we work
 
-Privacy first. No ads, no tracking and no accounts unless an app really needs them. We build properly, finish what we start and fix what users report.
+Privacy first. No ads, no tracking, no cookies and no accounts unless an app really needs them. We build properly, finish what we start and fix what users report.
