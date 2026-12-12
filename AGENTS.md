@@ -16,3 +16,11 @@ The SNW Labs GitHub organisation profile. GitHub shows `profile/README.md` from 
 
 ## Status
 Published 2026-12-05.
+
+## Tools on the owner's laptop
+Set up 2026-12-13 and available to any AI assistant working here. MCPs are configured in Claude Code, claude-strata and opencode.
+- Blender MCP (`blender`): Blender must be open with the MCP addon on. Headless `blender -b --python script.py` works too.
+- GIMP MCP (`gimp`): GIMP must be open; the plugin starts automatically.
+- Video: ffmpeg is on PATH. Remotion workspace in `C:\claude\video\remotion` (Remotion skills plus the `remotion` docs MCP). Kdenlive and melt are in `%LOCALAPPDATA%\Programs\Kdenlive\bin`; there is no MCP for it, so write `.kdenlive` (MLT XML) project files and render them with melt.
+- Image generation: ComfyUI on the Strata PC (`C:\claude\artwork\gen.py`). Do video work on the laptop, not the Strata PC.
+- Gradle/Cargo build output lives in `C:\buildsDir` through junctions; after adding a module, run `C:\claude\home\link-builds.ps1`.
