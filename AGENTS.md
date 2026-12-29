@@ -10,6 +10,9 @@ The SNW Labs GitHub organisation profile. GitHub shows `profile/README.md` from 
 - App list comes from the projects in `C:\claude` on the owner's PC. Only SNWCL Weather is released (as of 2026-12-05); the rest are "Coming soon".
 - "Word Finder" is a placeholder name for the `finder-word-meta` game; confirm the real name with the owner.
 
+## Comment footer
+`brand/footer.html` is the GitHub sign-off for comments, READMEs and release notes (owner pastes it from a saved reply). It loads the logos in `brand/` by raw URL, so do not move or rename them.
+
 ## Owner preferences
 - Keep replies short and plain; be economical with tokens and tool calls.
 - Git: branch -> commit -> PR -> request review from snw-dev (skip if it fails) -> comment "Seen" -> squash merge. No AI attribution anywhere.
